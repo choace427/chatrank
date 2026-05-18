@@ -1,0 +1,27 @@
+{
+  "name": "chatrank",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "wrangler:login": "cd exec/www && pnpm wrangler login",
+    "dev:clickhouse": "clickhouse",
+    "dev:webapp": "pnpm --filter webapp dev",
+    "dev:www": "pnpm --filter www dev",
+    "dev:www:lite": "pnpm --filter www dev:lite",
+    "dev:agent-os": "pnpm --filter agent-os dev --test-scheduled",
+    "dev:agent-os:trigger": "curl \"http://localhost:5551/__scheduled?cron=0+*+*+*+*\"",
+    "build": "pnpm --filter \"@chatrank/*\" build",
+    "build:sitemap": "pnpm --filter www build:sitemap",
+    "build:db": "pnpm --filter db build",
+    "depl": "pnpm typecheck && pnpm build:db && pnpm --filter \"@chatrank/*\" depl",
+    "typecheck": "pnpm --filter \"@chatrank/*\" typecheck"
+  },
+  "dependencies": {
+    "dedent": "^1.5.3",
+    "openai": "^4.93.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3"
+  }
+}

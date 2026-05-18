@@ -1,0 +1,3 @@
+packages:
+  - 'exec/*'
+  - 'lib/*'

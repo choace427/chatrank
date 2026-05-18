@@ -1,0 +1,27 @@
+{
+  "name": "@chatrank/rich-text",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@markdoc/markdoc": "^0.4.0",
+    "clsx": "^2.1.1",
+    "@chatrank/styled": "workspace:*",
+    "@chatrank/ui-kit": "workspace:*",
+    "radix-ui": "^1.1.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "react": "^19.1.0"
+  },
+  "peerDependencies": {
+    "@types/react": "^19.1.2",
+    "react": "^19.1.0"
+  }
+}

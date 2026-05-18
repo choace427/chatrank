@@ -1,0 +1,21 @@
+{
+  "name": "@chatrank/scripts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "hello": "pnpm build && node dist/hello.js",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@chatrank/config": "workspace:*",
+    "@types/node": "^22.10.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "wrangler": "^3.22.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

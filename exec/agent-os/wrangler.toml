@@ -1,0 +1,102 @@
+name = "agent-os"
+main = "src/index.ts"
+compatibility_date = "2024-10-22"
+tail_consumers = [{service = "agent-os-tail"}]
+
+
+[durable_objects]
+bindings = [
+  { name = "AGENT_OS", class_name = "AgentOS" }
+]
+
+[observability.logs]
+enabled = true
+
+[[migrations]]
+tag = "v1"
+new_classes = ["AgentOS"]
+
+[[workflows]]
+# name of your workflow
+name = "prompt-ranking-report-runner"
+# binding name env.PROMPT_RANKING_REPORT_RUNNER
+binding = "PROMPT_RANKING_REPORT_RUNNER"
+# this is class that extends the Workflow class in src/index.ts
+class_name = "PromptRankingReportRunnerWorkflow"
+
+[[workflows]]
+# name of your workflow
+name = "cron-data"
+# binding name env.CRON_DATA
+binding = "CRON_DATA"
+# this is class that extends the Workflow class in src/index.ts
+class_name = "CronDataWorkflow"
+
+[[workflows]]
+# name of your workflow
+name = "job-task-status-updater"
+# binding name env.JOB_TASK_STATUS_UPDATER
+binding = "JOB_TASK_STATUS_UPDATER"
+# this is class that extends the Workflow class in src/index.ts
+class_name = "JobTaskStatusUpdaterWorkflow"
+
+[[workflows]]
+# name of your workflow
+name = "search-volume-pipeline"
+# binding name env.SEARCH_VOLUME_PIPELINE
+binding = "SEARCH_VOLUME_PIPELINE"
+# this is class that extends the Workflow class in src/index.ts
+class_name = "SearchVolumePipelineWorkflow"
+
+[[kv_namespaces]]
+binding = "agentos_cache"
+id = "5ac9756e166c411b943311bdd3700f0b"
+
+[[queues.producers]]
+binding = "QUEUE_PRODUCER__BILLING_STRIPE_SYNC"
+queue = "billing-stripe-sync"
+
+[[queues.consumers]]
+queue = "billing-stripe-sync"
+max_batch_size = 10
+max_batch_timeout = 30
+max_retries = 3
+dead_letter_queue = "billing-stripe-sync-dlq"
+
+# Site scraper - Page
+[[queues.producers]]
+binding = "QUEUE_PRODUCER__SITE_SCRAPER_SCRAPE_PAGE_REQUEST"
+queue = "site-scraper-scrape-page-request"
+
+[[queues.consumers]]
+queue = "site-scraper-scrape-page-request"
+max_batch_size = 1
+max_batch_timeout = 1
+max_retries = 1
+dead_letter_queue = "site-scraper-scrape-page-request-dlq"
+
+# Site scraper - Domain
+[[queues.producers]]
+binding = "QUEUE_PRODUCER__SITE_SCRAPER_SCRAPE_DOMAIN_REQUEST"
+queue = "site-scraper-scrape-domain-request"
+
+[[queues.consumers]]
+queue = "site-scraper-scrape-domain-request"
+max_batch_size = 1
+max_batch_timeout = 1
+max_retries = 1
+dead_letter_queue = "site-scraper-scrape-domain-request-dlq"
+
+[[kv_namespaces]]
+binding = "chatrankworkercache"
+id = "3e7c4d4dbc2c490bbdd39d41ead2dfff"
+
+[triggers]
+crons = [
+  "0 2 * * *",
+  "0 3 * * *",
+  "*/5 * * * *",
+  "*/15 * * * *",
+  # every hour
+  "0 * * * *"
+]

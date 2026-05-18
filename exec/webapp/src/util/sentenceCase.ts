@@ -1,0 +1,1 @@
+export const sentenceCase = (str?: string | null | undefined) => !str ? '' : str.charAt(0).toUpperCase() + str.slice(1).toLowerCase().replace(/_/g, ' ')

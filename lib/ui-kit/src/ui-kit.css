@@ -1,0 +1,22 @@
+.cursor-blinking {
+  animation: blinker 1s linear infinite;
+}
+
+@keyframes blinker {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.cursor-blinking-magic-text {
+  animation: blinkermagic 1s linear infinite;
+}
+
+@keyframes blinkermagic {
+  50% {
+    display: none;
+  } 
+}

@@ -1,0 +1,10 @@
+[project]
+name = "chatrank-agentos-pipeline"
+version = "0.1.0"
+description = "Pipelines for ChatRank"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+  "prefect",
+  "prefect-cloud",
+]

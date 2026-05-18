@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+@source "../../../lib/ui-kit/src/";
+@plugin "daisyui" {
+  themes: chatrank --default, chatrank --prefersdark;
+  prefix: "ds-";
+  logs: true;
+  root: html[data-supports-darkmode];
+}
+
+@plugin "daisyui/theme" {
+  name: "chatrank";
+  default: true;
+  prefersdark: false;
+  color-scheme: "light";
+  --color-base-100: oklch(98% 0.002 247.839);
+  --color-base-200: oklch(96% 0.003 264.542);
+  --color-base-300: oklch(95% 0.038 75.164);
+  --color-base-content: oklch(27% 0.033 256.848);
+  --color-primary: oklch(64% 0.222 41.116);
+  --color-primary-content: oklch(98% 0.016 73.684);
+  --color-secondary: oklch(87% 0.01 258.338);
+  --color-secondary-content: oklch(21% 0.034 264.665);
+  --color-accent: oklch(83% 0.128 66.29);
+  --color-accent-content: oklch(26% 0.079 36.259);
+  --color-neutral: oklch(27% 0.033 256.848);
+  --color-neutral-content: oklch(98% 0.002 247.839);
+  --color-info: oklch(93% 0.032 255.585);
+  --color-info-content: oklch(28% 0.091 267.935);
+  --color-success: oklch(45% 0.124 130.933);
+  --color-success-content: oklch(98% 0.026 102.212);
+  --color-warning: oklch(90% 0.182 98.111);
+  --color-warning-content: oklch(28% 0.066 53.813);
+  --color-error: oklch(57% 0.245 27.325);
+  --color-error-content: oklch(97% 0.013 17.38);
+  --radius-selector: 0.25rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.21875rem;
+  --border: 0.5px;
+  --depth: 1;
+  --noise: 1;
+}
+
+html,
+body {
+  font-family: 'Rubik', sans-serif;
+}
+

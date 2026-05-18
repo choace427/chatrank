@@ -1,0 +1,58 @@
+{
+  "urls": [
+    {
+      "loc": "https://chatrank.ai/",
+      "lastmod": "2025-06-11T09:06:38+01:00",
+      "changefreq": "monthly",
+      "priority": "1.0"
+    },
+    {
+      "loc": "https://chatrank.ai/blog",
+      "lastmod": "2025-06-11T09:07:08+01:00",
+      "changefreq": "monthly",
+      "priority": "1.0"
+    },
+    {
+      "loc": "https://chatrank.ai/guides",
+      "lastmod": "2025-06-11T09:07:08+01:00",
+      "changefreq": "monthly",
+      "priority": "1.0"
+    },
+    {
+      "loc": "https://chatrank.ai/policies/privacy",
+      "lastmod": "2025-06-14T09:07:08+01:00",
+      "changefreq": "monthly",
+      "priority": "0.2"
+    },
+    {
+      "loc": "https://chatrank.ai/policies/terms-of-service",
+      "lastmod": "2025-06-12T09:07:08+01:00",
+      "changefreq": "monthly",
+      "priority": "0.2"
+    },
+    {
+      "loc": "https://chatrank.ai/pricing",
+      "lastmod": "2025-06-10T15:56:32+01:00",
+      "changefreq": "monthly",
+      "priority": "1.0"
+    },
+    {
+      "loc": "https://chatrank.ai/reports/landing/prompt-ranking",
+      "lastmod": "2025-04-21T10:10:32+01:00",
+      "changefreq": "monthly",
+      "priority": "1.0"
+    },
+    {
+      "loc": "https://chatrank.ai/solutions/agencies",
+      "lastmod": "2025-06-10T15:56:32+01:00",
+      "changefreq": "monthly",
+      "priority": "1.0"
+    },
+    {
+      "loc": "https://chatrank.ai/solutions/brands",
+      "lastmod": "2025-06-10T15:56:32+01:00",
+      "changefreq": "monthly",
+      "priority": "1.0"
+    }
+  ]
+}

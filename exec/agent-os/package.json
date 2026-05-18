@@ -1,0 +1,41 @@
+{
+  "name": "@chatrank/agent-os",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "DEV=true wrangler dev --port=5551",
+    "build": "wrangler build",
+    "depl": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@chatrank/api": "workspace:*",
+    "@chatrank/config": "workspace:*",
+    "@chatrank/db": "workspace:*",
+    "@chatrank/integrations": "workspace:*",
+    "@chatrank/interface": "workspace:*",
+    "@chatrank/prompts": "workspace:*",
+    "@chatrank/scraper": "workspace:*",
+    "@chatrank/util": "workspace:*",
+    "@chatrank/wrap": "workspace:*",
+    "@cloudflare/workers-types": "^4.20240117.0",
+    "cheerio": "^1.0.0",
+    "hast-util-to-string": "^3.0.1",
+    "hono": "^4.7.8",
+    "lodash": "^4.17.21",
+    "pino": "^9.6.0",
+    "rehype-parse": "^9.0.1",
+    "rehype-remark": "^10.0.0",
+    "remark-gfm": "^4.0.1",
+    "remark-stringify": "^11.0.0",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.0.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.14",
+    "@types/turndown": "^5.0.5",
+    "typescript": "^5.3.3",
+    "wrangler": "^3.22.1"
+  }
+}

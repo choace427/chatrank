@@ -1,0 +1,30 @@
+{
+  "include": [
+    "env.d.ts",
+    "**/*.ts",
+    "**/*.tsx", "../../lib/api/src/context/env.ts", "../../lib/api/src/context/session.ts", "../../lib/api/src/context/ChatrankWebappCache.ts", "../../lib/api/src/controllers/agent-os/jobs.ts", "../../lib/api/src/controllers/agent-os/templates.ts", "../../lib/api/src/controllers/prompts/loadTopicTableData.ts", "../../lib/api/src/controllers/prompts/loadPromptTableData.ts", "../../lib/api/src/controllers/citations/loadNewsroomStories.ts", "../../lib/api/src/routes/charts/visibilitySummaryGraph.ts", "../../lib/api/src/controllers/citations/loadTopBrands.ts", "../webapp/src/util/sentenceCase.ts", "../../lib/api/src/controllers/metadata/loadMetadata.ts", "../../lib/api/src/controllers/metadata/getMetaFromUrl.ts", "../../lib/api/src/controllers/citations/topResultsByBrandAndPromptId.ts",
+  ],
+  "compilerOptions": {
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "types": ["vite/client",],
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "moduleResolution": "Bundler",
+    "module": "ESNext",
+    "resolveJsonModule": true,
+    "target": "ES2022",
+    "strict": true,
+    "allowJs": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./app/webapp-bridge/*"],
+      "~/*": ["./app/*"]
+    },
+
+    // Remix takes care of building everything in `remix build`.
+    "noEmit": true
+  }
+}

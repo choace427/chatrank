@@ -1,0 +1,7 @@
+export * from './configFiles/task'
+export * from './configFiles/parseRobotTxt'
+export * from './ensure-page-exists/task'
+export * from './generate-facts/task'
+export * from './generate-snapshot/task'
+export * from './generate-validations/task'
+export * from './markOldPagesOld/task'
